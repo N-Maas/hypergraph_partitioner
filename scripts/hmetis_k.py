@@ -41,7 +41,7 @@ for line in hg:
         continue
     hg_param = line.split()
     numNodes= hg_param[1]
-    break;
+    break
 hg.close()
 
 if args.objective == "cut":

@@ -41,7 +41,7 @@ for line in hg:
         continue
     hg_param = line.split()
     numNodes= hg_param[0]
-    break;
+    break
 hg.close()
 
 #We use hMetis-RB as initial partitioner. If called to partition a graph into k parts

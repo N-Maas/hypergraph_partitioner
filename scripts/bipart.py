@@ -44,7 +44,7 @@ for line in hg:
         continue
     hg_param = line.split()
     numNodes= hg_param[1]
-    break;
+    break
 hg.close()
 
 exp = 1.0 / math.log(args.k,2)
