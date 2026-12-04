@@ -45,6 +45,7 @@ partitioner_mapping = {
     "KaFFPa-EcoS":      Partitioner("kaffpa_ecosocial", "graph", parallel=False),
     "KaFFPa-Strong":    Partitioner("kaffpa_strong", "graph", parallel=False),
     "KaFFPa-StrongS":   Partitioner("kaffpa_strongsocial", "graph", parallel=False),
+    "KaFFPa-PB":        Partitioner("kaffpa_perfectly_balanced", "graph", parallel=False),
     "ParHIP":           Partitioner("parhip", "graph", parallel=True),
     "ParMetis":         Partitioner("parmetis", "graph", parallel=True),
 }

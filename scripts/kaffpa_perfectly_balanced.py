@@ -12,7 +12,7 @@ import signal
 ###################################
 # SETUP ENV
 ###################################
-algorithm = "KaFFPa-PerfectlyBalanced"
+algorithm = "KaFFPa-PB"
 kaffpa = os.environ.get("KAFFPA")
 assert (kaffpa != None), "check env.sh"
 ###################################
